@@ -575,8 +575,9 @@ input[type="range"] {
   margin-top: 4px;
 }
 
-.radio-card {
+.control-group label.radio-card {
   display: flex;
+  flex-direction: row;
   align-items: flex-start;
   gap: 12px;
   padding: 14px 16px;
@@ -586,6 +587,8 @@ input[type="range"] {
   text-transform: none;
   letter-spacing: normal;
   font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 500;
 }
 
 .radio-card:has(input:checked) {
