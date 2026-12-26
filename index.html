@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KESTREL STRUCTURAL — Commercial B2B Design-Build & Engineering</title>
+  <meta name="description" content="Institutional commercial construction, Grade-A corporate headquarters, steel-and-concrete industrial hubs, and turnkey B2B design-build delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Kestrel Structural Home">
+        <span class="brand-glyph" aria-hidden="true"></span>
+        <span class="brand-text">KESTREL<span class="brand-sub">STRUCTURAL</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#portfolio">Projects</a>
+        <a href="#estimator">Tender Estimator</a>
+        <a href="#standards">Delivery Ledger</a>
+        <button type="button" class="btn-outline" id="openTenderTop">Request Tender Dossier</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 01. MONUMENTAL HERO -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="mono-kicker">01 / INSTITUTIONAL B2B COMMERCIAL CONTRACTING</p>
+          <h1>We build commercial landmarks engineered to <em>outlast cycles.</em></h1>
+          <p class="hero-lead">
+            Turnkey core-and-shell, Grade-A corporate headquarters, and high-bay steel logistics campuses delivered under Guaranteed Maximum Price contracts with zero-clash BIM coordination.
+          </p>
+          <div class="hero-actions">
+            <a href="#estimator" class="btn-solid">Estimate Commercial Scope</a>
+            <a href="#portfolio" class="btn-ghost">Inspect Flagship Builds</a>
+          </div>
+        </div>
+
+        <dl class="hero-telemetry" aria-label="Key institutional delivery figures">
+          <div class="telemetry-row">
+            <dt>COMMERCIAL AREA DELIVERED</dt>
+            <dd>6.4M <span>SQ.FT</span></dd>
+          </div>
+          <div class="telemetry-row">
+            <dt>SCHEDULE ADHERENCE</dt>
+            <dd>98.4<span>% ON-TIME</span></dd>
+          </div>
+          <div class="telemetry-row">
+            <dt>SAFETY INDEX (TRIR)</dt>
+            <dd>0.00 <span>LTI INCIDENTS</span></dd>
+          </div>
+          <div class="telemetry-row">
+            <dt>STRUCTURAL CODE</dt>
+            <dd>IS 456 <span>/ EUROCODE 2</span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="container hero-media-wrap">
+        <figure class="architectural-plate">
+          <img
+            src="./assets/hero-tower.jpg"
+            alt="Monumental travertine concrete and recessed bronze glass commercial headquarters tower at golden hour"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+          <figcaption class="plate-caption">
+            <span class="mono-label">FIG 01.A — ONE HORIZON CORPORATE HQ</span>
+            <span class="mono-label">ELEV +68.40M · BOARD-FORMED CONCRETE &amp; BRONZE CURTAIN WALL</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02. INTERACTIVE FLAGSHIP PORTFOLIO -->
+    <section id="portfolio" class="section-dark reveal-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="mono-kicker light">02 / FLAGSHIP B2B DELIVERABLES</p>
+            <h2>Built for enterprise developers who measure risk in days and millimeters.</h2>
+          </div>
+          <div class="project-tabs" role="tablist" aria-label="Select flagship commercial project">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-project="horizon" id="tab-horizon">01 · Horizon HQ</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-project="meridian" id="tab-meridian">02 · Meridian Atrium</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-project="solis" id="tab-solis">03 · Solis R&amp;D Campus</button>
+          </div>
+        </div>
+
+        <div class="showcase-grid" role="tabpanel" aria-labelledby="tab-horizon" id="projectPanel">
+          <div class="showcase-image-frame">
+            <img
+              id="projectImg"
+              src="./assets/hero-tower.jpg"
+              alt="One Horizon Corporate HQ commercial headquarters facade"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="showcase-dossier">
+            <p class="mono-label accent" id="projectCode">PROJECT REF // KST-2026-014</p>
+            <h3 id="projectTitle">One Horizon Corporate HQ</h3>
+            <p class="dossier-summary" id="projectSummary">
+              A 380,000 sq.ft. post-tensioned commercial headquarters with cantilevered plaza, triple-glazed solar-control bronze envelope, and LEED Platinum certification delivered 14 days ahead of lender milestone.
+            </p>
+
+            <dl class="spec-grid">
+              <div>
+                <dt>BUILT-UP AREA</dt>
+                <dd id="specArea">380,000 sq.ft</dd>
+              </div>
+              <div>
+                <dt>STRUCTURAL SYSTEM</dt>
+                <dd id="specSystem">Post-Tensioned Flat Slab</dd>
+              </div>
+              <div>
+                <dt>SCHEDULE VARIANCE</dt>
+                <dd id="specVariance">-14 Days Ahead</dd>
+              </div>
+              <div>
+                <dt>CLIENT SECTOR</dt>
+                <dd id="specSector">Institutional Financial Services</dd>
+              </div>
+            </dl>
+
+            <div class="dossier-footer">
+              <button type="button" class="btn-solid light-accent" id="openTenderFromProject">Request Similar Scope Spec</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. INTERACTIVE B2B TENDER SCOPE & TIMELINE ESTIMATOR -->
+    <section id="estimator" class="section-stone reveal-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="mono-kicker">03 / PRE-CONSTRUCTION ENGINEERING</p>
+            <h2>Interactive Commercial Scope &amp; Delivery Estimator</h2>
+          </div>
+          <p class="section-aside">
+            Calibrate your asset class, built-up footprint, and structural frame to model realistic B2B mobilization timelines before tendering.
+          </p>
+        </div>
+
+        <div class="estimator-layout">
+          <form class="estimator-controls" id="estimatorForm" aria-label="Commercial project scope controls">
+            <div class="control-group">
+              <label for="assetClass">Asset Class</label>
+              <select id="assetClass" name="assetClass">
+                <option value="office">Grade-A Commercial Office Tower</option>
+                <option value="logistics">High-Bay Industrial &amp; Logistics Hub</option>
+                <option value="campus">Enterprise Tech &amp; R&amp;D Campus</option>
+                <option value="mixed">Commercial Mixed-Use &amp; Retail Podium</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <div class="label-row">
+                <label for="areaRange">Gross Built-Up Area</label>
+                <output for="areaRange" id="areaOutput" class="mono-output">250,000 sq.ft</output>
+              </div>
+              <input id="areaRange" name="areaRange" type="range" min="50000" max="1000000" step="25000" value="250000" />
+              <div class="range-ticks" aria-hidden="true">
+                <span>50K sq.ft</span>
+                <span>500K sq.ft</span>
+                <span>1.0M sq.ft</span>
+              </div>
+            </div>
+
+            <fieldset class="control-group">
+              <legend>Primary Structural System</legend>
+              <div class="radio-stack">
+                <label class="radio-card">
+                  <input type="radio" name="structure" value="pt_rcc" checked />
+                  <span>
+                    <strong>Post-Tensioned RCC</strong>
+                    <small>Optimal floor-to-floor efficiency for multi-story commercial cores</small>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="structure" value="composite_steel" />
+                  <span>
+                    <strong>Composite Structural Steel</strong>
+                    <small>22% faster vertical erection &amp; long-span column-free plates</small>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="structure" value="precast" />
+                  <span>
+                    <strong>Precast Industrial Hybrid</strong>
+                    <small>Factory-cast tolerance for rapid industrial &amp; warehouse delivery</small>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="estimator-readout" aria-live="polite">
+            <p class="mono-label">ENGINEERING SCHEDULE MODEL</p>
+            <div class="readout-headline">
+              <span class="big-num" id="estMonths">16</span>
+              <span class="big-unit">Months<br />Design-Build</span>
+            </div>
+
+            <div class="phase-bars">
+              <div class="phase-item">
+                <div class="phase-meta">
+                  <span>Phase 01 · Geotech, Shoring &amp; Substructure</span>
+                  <strong id="phase1Text">3.5 mo</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill" id="phase1Bar" style="width: 24%"></div></div>
+              </div>
+              <div class="phase-item">
+                <div class="phase-meta">
+                  <span>Phase 02 · Structural Core, Slabs &amp; Steel Frame</span>
+                  <strong id="phase2Text">7.0 mo</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill" id="phase2Bar" style="width: 44%"></div></div>
+              </div>
+              <div class="phase-item">
+                <div class="phase-meta">
+                  <span>Phase 03 · Curtain Wall, MEP &amp; Commissioning</span>
+                  <strong id="phase3Text">5.5 mo</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill" id="phase3Bar" style="width: 32%"></div></div>
+              </div>
+            </div>
+
+            <dl class="readout-kpis">
+              <div>
+                <dt>BIM COORDINATION</dt>
+                <dd>LOD 400 Clash-Free</dd>
+              </div>
+              <div>
+                <dt>STRUCTURAL STEEL EST.</dt>
+                <dd id="estSteel">1,450 MT</dd>
+              </div>
+              <div>
+                <dt>CONTRACT MODEL</dt>
+                <dd>Guaranteed Max Price</dd>
+              </div>
+            </dl>
+
+            <button type="button" class="btn-solid full-width" id="openTenderWithEstimate">
+              Lock Estimate &amp; Request Pre-Qualification Pack
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. INSTITUTIONAL DELIVERY LEDGER -->
+    <section id="standards" class="section-ledger reveal-block">
+      <div class="container">
+        <p class="mono-kicker">04 / INSTITUTIONAL EXECUTION PROTOCOL</p>
+        <h2>How we de-risk large-format B2B commercial builds.</h2>
+
+        <div class="ledger-rows">
+          <article class="ledger-item">
+            <span class="ledger-index">01</span>
+            <h3>Guaranteed Maximum Price &amp; Open-Book BOQ</h3>
+            <p>Line-item procurement transparency across steel, ready-mix concrete, glazing, and MEP sub-packages—eliminating surprise variation orders mid-pour.</p>
+          </article>
+          <article class="ledger-item">
+            <span class="ledger-index">02</span>
+            <h3>BIM LOD-400 Pre-Pour Clash Resolution</h3>
+            <p>Every HVAC duct, fire riser, and post-tensioned tendon is resolved digitally before site mobilization, reducing field rework by over 80%.</p>
+          </article>
+          <article class="ledger-item">
+            <span class="ledger-index">03</span>
+            <h3>Weekly Executive Site Telemetry</h3>
+            <p>Direct owner dashboards with cube-strength test logs, drone orthomosaics, earned-value burn curves, and critical-path recovery tracking.</p>
+          </article>
+          <article class="ledger-item">
+            <span class="ledger-index">04</span>
+            <h3>Zero-LTI Commercial Safety Governance</h3>
+            <p>Dedicated EHS officers, third-party scaffolding certification, and ISO 45001 site protocols designed for institutional developer &amp; REIT compliance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="brand-text">KESTREL<span class="brand-sub">STRUCTURAL</span></p>
+        <p class="footer-note">Concept showcase built to demonstrate custom B2B commercial construction web architecture — zero generic templates, WCAG 2.2 AA clean, instant load.</p>
+      </div>
+      <div class="footer-meta">
+        <span class="mono-label">BUILT BY ADEM ZAIED · FULL-STACK WEB DESIGN &amp; ENGINEERING</span>
+        <button type="button" class="btn-outline light-outline" id="openTenderFooter">Start a Project Brief</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE LIGHT-DISMISS MODAL DIALOG (Modern Web Guidance compliant with Safari fallback) -->
+  <dialog id="tenderDialog" class="tender-dialog" closedby="any" aria-labelledby="tenderDialogTitle">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <div>
+          <p class="mono-kicker">COMMERCIAL TENDER DESK</p>
+          <h2 id="tenderDialogTitle">Request Pre-Qualification Dossier</h2>
+        </div>
+        <button type="button" class="dialog-close" id="closeTenderBtn" aria-label="Close tender dialog">✕</button>
+      </div>
+
+      <p class="dialog-context" id="dialogContext">
+        Share your project scope to receive our institutional credentials, structural case studies, and preliminary BOQ schedule within 48 hours.
+      </p>
+
+      <form id="tenderForm" class="tender-form">
+        <div class="field-row">
+          <div class="control-group">
+            <label for="clientName">Full Name</label>
+            <input id="clientName" name="clientName" type="text" required autocomplete="name" placeholder="Vikram Mehta" />
+          </div>
+          <div class="control-group">
+            <label for="clientCompany">Company / Developer</label>
+            <input id="clientCompany" name="clientCompany" type="text" required autocomplete="organization" placeholder="Apex Industrial Parks Ltd." />
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="clientEmail">Work Email</label>
+          <input id="clientEmail" name="clientEmail" type="email" required autocomplete="email" placeholder="procurement@company.com" />
+        </div>
+
+        <div class="control-group">
+          <label for="projectBrief">Scope Summary</label>
+          <textarea id="projectBrief" name="projectBrief" rows="3" required placeholder="Location, estimated built-up area, target groundbreaking quarter..."></textarea>
+        </div>
+
+        <div class="dialog-actions">
+          <button type="button" class="btn-ghost" id="cancelTenderBtn">Cancel</button>
+          <button type="submit" class="btn-solid">Submit Commercial Inquiry</button>
+        </div>
+        <p class="form-status" id="tenderStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
